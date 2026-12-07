@@ -1,0 +1,6 @@
+{
+  "name": "DiziMedia School Management System",
+  "description": "Premium school website and automated school management system featuring admissions, fee management, attendance, exam results, notices, and role-based secure dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
